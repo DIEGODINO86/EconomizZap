@@ -1,0 +1,7 @@
+{
+  "description": "MarketMaster AI - Intelligent Grocery Assistant",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "MarketMaster AI"
+}
